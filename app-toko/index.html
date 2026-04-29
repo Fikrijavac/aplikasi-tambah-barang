@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toko</title>
+
+<style>
+    body { font-family: Arial; padding: 20px; }
+    input, button { margin: 5px; padding: 8px; }
+    table { border-collapse: collapse; }
+    th, td { padding: 8px; }
+</style>
+
+</head>
+<body>
+
+<h2>Tambah Barang</h2>
+
+<form id="formBarang">
+    <input type="text" id="nama_barang" placeholder="Nama Barang" required>
+    <input type="number" id="harga" placeholder="Harga" required>
+    <button type="submit">Simpan</button>
+</form>
+
+<hr>
+
+<h2>Data Barang</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Harga</th>
+        </tr>
+    </thead>
+    <tbody id="dataBarang"></tbody>
+</table>
+
+<!-- 🔥 PENTING: tambahkan defer -->
+<script src="app.js" defer></script>
+
+</body>
+</html>
